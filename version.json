@@ -1,1 +1,1 @@
-{"version":"1.0.6","build":9,"apk":"https://github.com/zahanyn-cmd/gomla-manager-releases/raw/main/1-gomla-1.0.6.apk","sha256":"d0cbc7a19de8e12603a18cc3fad10f0b18f1a3170b97b30c985f745fc54399b9","notes":"إدارة التصنيفات: إضافة وتعديل ومسح التصنيفات والأنواع الفرعية"}
+{"version":"1.0.5c","build":8,"apk":"https://github.com/zahanyn-cmd/gomla-manager-releases/raw/main/1-gomla-1.0.5c.apk","sha256":"e00b587b2c51bd4f5b01a5e6d07fe45076c27c6f993e835effb1b5f3f8935ee4","notes":"إصلاح المسح من شاشة الحركة، وإصلاح عرض التصنيف في الإدخال اليدوي"}
