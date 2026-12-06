@@ -1,1 +1,7 @@
-{"version": "1.2.7", "build": 21, "apk": "https://github.com/zahanyn-cmd/gomla-manager-releases/releases/download/v1.2.7/gomla-manager-1.2.7.apk", "sha256": "88b8bc9496fa63ee4014ed94b90f3b7fded24c46b18d08ff391da857c6f0952e", "notes": "قفل اليوم بنداء واحد مجمّع مع معاينة قبل التنفيذ وقايمة الفشل وزرار «كمّل الباقي» · إخفاء الأقسام بالسحب لليسار مع رجّع فوري وشريط «فيه N أقسام مخفية» · عناوين الأقسام بسهم · رقم النسخة في الرئيسية"}
+{
+  "version": "1.2.8",
+  "build": 22,
+  "apk": "https://github.com/zahanyn-cmd/gomla-manager-releases/releases/download/v1.2.8/gomla-manager-1.2.8.apk",
+  "sha256": "29fbffe948a16d631dd5205902a6ab3159f4516af70cebc82089c951f4f386dc",
+  "notes": "إصلاح فحص التحديث (appLatest كان بيرجّع خطأ فالتطبيق ما كانش بيعرف إن فيه نسخة جديدة) · شريط تحديث في الرئيسية بيظهر لما ينزل إصدار جديد مع زرار «حدّث الآن» · سطر «التحقق من التحديث» في الإعدادات"
+}
