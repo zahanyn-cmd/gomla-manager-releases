@@ -1,7 +1,7 @@
 {
-  "version": "1.2.8",
-  "build": 22,
-  "apk": "https://github.com/zahanyn-cmd/gomla-manager-releases/releases/download/v1.2.8/gomla-manager-1.2.8.apk",
-  "sha256": "29fbffe948a16d631dd5205902a6ab3159f4516af70cebc82089c951f4f386dc",
-  "notes": "إصلاح فحص التحديث (appLatest كان بيرجّع خطأ فالتطبيق ما كانش بيعرف إن فيه نسخة جديدة) · شريط تحديث في الرئيسية بيظهر لما ينزل إصدار جديد مع زرار «حدّث الآن» · سطر «التحقق من التحديث» في الإعدادات"
+  "version": "1.2.9",
+  "build": 23,
+  "apk": "https://github.com/zahanyn-cmd/gomla-manager-releases/releases/download/v1.2.9/gomla-manager-1.2.9.apk",
+  "sha256": "57ec71b76938d2eb2e570507aeb8634a592e9763c64089ce28f4d9d20e9b1c62",
+  "notes": "إصلاح الطابور الأوفلاين: الكتابات اللي بتتحفظ على الجهاز بقت مربوطة بالحساب ومش بتتبعت بتوكن حساب تاني · الفلاش بقى بيشيل كل تعديل بعد ما السيرفر يأكده بس، فمفيش تعديل بيضيع لو الشبكة قطعت في النص"
 }
